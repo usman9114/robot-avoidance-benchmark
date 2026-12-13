@@ -1,6 +1,6 @@
 """Run every scenario through every strategy; write CSV, a summary table and a chart.
 
-  python benchmark.py            # 40 encounters (the client's real job asks for 200)
+  python benchmark.py            # 40 encounters (use --n 200 for a full run)
   python benchmark.py --n 200
 """
 import argparse
